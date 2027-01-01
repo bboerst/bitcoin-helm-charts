@@ -1,6 +1,6 @@
 dependencies:
 - name: mariadb
   repository: https://charts.bitnami.com/bitnami
-  version: 28.1.4
-digest: sha256:d1e7a7667e131f08285cfe91e5bca6b625694756c9ba6439702a6f279e7d77b5
-generated: "2026-10-25T17:41:23.609304-06:00"
+  version: 28.1.12
+digest: sha256:f1d141ee89fcc1389107a0f33128187369ee2ac978a734e250bed2a315a394d8
+generated: "2027-01-01T01:00:20.250350553Z"
